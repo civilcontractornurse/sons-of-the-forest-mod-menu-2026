@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <AssemblyName>sons-of-the-forest-mod-menu-2026</AssemblyName>
+  </PropertyGroup>
+</Project>
+# page-7vkp-4b9a42
